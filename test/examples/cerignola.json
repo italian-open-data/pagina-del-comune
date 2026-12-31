@@ -1,5 +1,5 @@
 {
- "indice": {
+ "index": {
   "schema_version": 1,
   "istat": "071020",
   "name": "Cerignola",
@@ -1667,7 +1667,7 @@
    }
   ]
  },
- "cruscotto": {
+ "dashboard": {
   "kpi_summary": {
    "redditi_mef": {
     "anno_fiscale": 2024,

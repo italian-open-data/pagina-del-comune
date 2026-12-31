@@ -1,42 +1,48 @@
 # La pagina del comune
 
-> Se un dato è pubblico, lo trovi qui.
+*[Italiano](README.it.md)*
 
-Cerchi il tuo comune e vedi in una pagina i dati pubblici che si trovano, con la fonte: quanto spende, quando passa la plastica, quante scuole ci sono. E anche **che cosa manca** e che cosa non sappiamo.
+> If data are public, you find them here.
 
-Un progetto indipendente e senza scopo di lucro. Non è il sito di nessun comune.
+Search for your municipality in Italy and see on one page the public data that can be found, with their source: how much it spends, when plastic is collected, how many schools there are. And also **what is missing** and what we do not know.
 
-## Da dove vengono i dati
+The page is in Italian. An independent, non-profit project: it is not the site of any municipality.
 
-Qui dentro non c'è nessun dato dei comuni, solo l'elenco dei loro nomi. La pagina li chiede alle fonti mentre la guardi:
+## Where the data come from
 
-| Fonte | Che cosa dà |
+There are no data of the municipalities in here, only the list of their names. The page asks the sources while you look:
+
+| Source | What it gives |
 |---|---|
-| [Italian Open Data](https://github.com/italian-open-data/italian-open-data) | Dove sta ogni dato, in che stato è, e perché manca ([il file di un comune](https://github.com/italian-open-data/italian-open-data/blob/main/docs/it/FILE-DEL-COMUNE.md)) |
-| [Cruscotto Italia](https://cruscotto-italia.dati.gov.it/) di AgID, CC BY 4.0 | Molti numeri: spesa, contratti, PNRR, redditi, fibra |
+| [Italian Open Data](https://github.com/italian-open-data/italian-open-data) | Where each dataset is, in what state, and why it is missing ([the file of a municipality](https://github.com/italian-open-data/italian-open-data/blob/main/docs/MUNICIPALITY-FILE.md)) |
+| [Cruscotto Italia](https://cruscotto-italia.dati.gov.it/) by AgID, CC BY 4.0 | Many numbers: spending, contracts, PNRR, incomes, fibre |
 
-Se Cruscotto Italia non risponde, la pagina funziona lo stesso e al posto di quei numeri mette il link. Non c'è nessun server e non si registra che cosa cerchi.
+If Cruscotto Italia does not answer, the page still works and shows the link in place of those numbers. There is no server, and what you search for is not recorded.
 
-## Il punteggio
+## The score
 
-Da 0 a 100: la parte dei dati cercati che si trova, da qualunque ente ufficiale. Ogni dato pesa uguale. Non contano i dati per cui forse non c'è nulla da pubblicare, né i due che l'indice non cerca ancora per nessuno (C02 e C07).
+From 0 to 100: the share of the datasets searched for that can be found, from any official body. Every dataset weighs the same. Datasets for which there may be nothing to publish do not count, nor do the two the index does not look for yet in any municipality (C02 and C07).
 
-**Non è un voto al comune:** se il suo sito non risponde ai nostri programmi, il punteggio scende anche quando ha pubblicato tutto. Per questo non facciamo classifiche.
+**It is not a mark for the municipality:** if its site does not answer our programs, the score goes down even when it has published everything. That is why we make no rankings.
 
-## Provarla
+## Trying it
 
 ```bash
-npm start   # apre http://localhost:8000, serve Python 3
-npm test    # le prove, serve Node 22
+npm start   # serves http://localhost:8000, needs Python 3
+npm test    # the tests, needs Node 22
 ```
 
 | | |
 |---|---|
-| `js/risposte.js` | Dai dati alle risposte e al punteggio: solo funzioni, provate in `test/` |
-| `js/app.js` | La ricerca e la pagina |
-| `js/catalogo.js` | Il nome breve e l'icona di ogni dato |
-| `dati/comuni.json` | L'elenco per la ricerca, scritto da `strumenti/comuni.py` |
+| `js/answers.js` | From the data to the answers and the score: functions only, tested in `test/` |
+| `js/app.js` | The search and the page |
+| `js/catalog.js` | The short name and the icon of each dataset |
+| `data/municipalities.json` | The list for the search, written by `tools/municipalities.py` |
 
-## Licenze
+[comuni-in-pixel](https://github.com/italian-open-data/comuni-in-pixel), the same data as a game, has its own copy of the score, the catalog and the list: when they change here, they change there.
 
-Codice: [MIT](LICENSE). Icone: [Lucide](https://lucide.dev), ISC. Carattere: [Overpass](font/LICENSE), OFL. I dati restano delle loro fonti, con le loro licenze.
+Code, comments and documentation are in English, with an Italian translation of the documents. What the page shows is in Italian. Names that come from a source, such as `reddito_medio_eur`, stay as the source writes them.
+
+## Licenses
+
+Code: [MIT](LICENSE). Icons: [Lucide](https://lucide.dev), ISC. Font: [Overpass](fonts/LICENSE), OFL. The data stay with their sources, under their licenses.

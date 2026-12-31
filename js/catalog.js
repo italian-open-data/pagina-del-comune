@@ -1,6 +1,6 @@
-// I dati del catalogo di Italian Open Data: nome breve e icona. Un dato nuovo, che qui non c'è, prende il suo codice e un'icona generica.
-// Icone: Lucide (https://lucide.dev), licenza ISC.
-export const CATALOGO = {
+// The datasets of the Italian Open Data catalog: short name (shown on the page, in Italian) and icon. A new dataset that is not here gets
+// its code and a generic icon. Icons: Lucide (https://lucide.dev), ISC license.
+export const CATALOG = {
   A01: ["Bilancio di previsione", "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\" /> <line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\" /> <path d=\"M16 10h.01\" /> <path d=\"M12 10h.01\" /> <path d=\"M8 10h.01\" /> <path d=\"M12 14h.01\" /> <path d=\"M8 14h.01\" /> <path d=\"M12 18h.01\" /> <path d=\"M8 18h.01\" />"],
   A02: ["Rendiconto", "<path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\" /> <path d=\"m9 9.5 2 2 4-4\" />"],
   A03: ["Dati sui pagamenti", "<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\" /> <circle cx=\"12\" cy=\"12\" r=\"2\" /> <path d=\"M6 12h.01M18 12h.01\" />"],
@@ -64,4 +64,4 @@ export const CATALOGO = {
   C18: ["Rischio sismico e idrogeologico", "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\" />"],
   C19: ["Ospedali", "<path d=\"M12 7v4\" /> <path d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /> <path d=\"M14 9h-4\" /> <path d=\"M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2\" /> <path d=\"M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16\" />"],
 };
-export const GENERICA = '<circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/>';
+export const GENERIC = '<circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/>';

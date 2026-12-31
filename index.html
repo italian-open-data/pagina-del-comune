@@ -6,29 +6,29 @@
 <title>La pagina del comune</title>
 <meta name="description" content="I dati pubblici di ogni comune italiano, a colpo d'occhio: domande semplici, risposte con la fonte, e che cosa manca.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4da2'/%3E%3Ccircle cx='16' cy='13' r='7' fill='%23fff' stroke='%23ffd23f' stroke-width='3'/%3E%3Cpath d='M11 20l-2 9 4-2 3-5 3 5 4 2-2-9z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="style.css">
 <script type="module" src="js/app.js"></script>
 </head>
-<body data-vista="inizio">
+<body data-view="home">
 <header class="band top"><div class="in">
 <div class="bar"><b><a href="#">Italian Open Data</a></b>
-<form id="cerca" role="search"><input id="nome" type="text" role="combobox" aria-label="Nome del comune" aria-autocomplete="list" aria-controls="lista" aria-expanded="false" autocomplete="off" spellcheck="false" placeholder="Scrivi il nome del comune"><button>Cerca</button><ul id="lista" role="listbox" aria-label="Comuni" hidden></ul></form>
+<form id="search" role="search"><input id="query" type="text" role="combobox" aria-label="Nome del comune" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false" autocomplete="off" spellcheck="false" placeholder="Scrivi il nome del comune"><button>Cerca</button><ul id="suggestions" role="listbox" aria-label="Comuni" hidden></ul></form>
 <p id="msg" role="status"></p></div>
 <noscript><p>Questa pagina chiede i dati alle fonti mentre la guardi: serve JavaScript.</p></noscript>
-<div class="solo inizio benv"><h1>Che cosa sai del tuo comune?</h1>
+<div class="only home welcome"><h1>Che cosa sai del tuo comune?</h1>
 <p>Quanto spende, quando passa la plastica, quante scuole ci sono. Scrivi il nome di uno dei 7.894 comuni italiani: vedi i dati pubblici che si trovano, con la fonte, e quelli che mancano.</p>
-<p class="prova">Per esempio: <a href="#071020">Cerignola</a> <a href="#022182">Stenico</a> <a href="#015146">Milano</a></p></div>
-<p class="solo avviso" id="avviso" role="status"></p>
-<div class="solo comune"><div class="sign"><div><div><h1 id="h"></h1><p class="where" id="dove"></p>
-<div class="score"><div class="ros"><svg id="ros" viewBox="0 0 200 250" aria-hidden="true"></svg><strong id="n"></strong></div><span>su 100: quanta parte dei dati troviamo</span></div><p class="why" id="why"></p></div>
+<p class="examples">Per esempio: <a href="#071020">Cerignola</a> <a href="#022182">Stenico</a> <a href="#015146">Milano</a></p></div>
+<p class="only notice" id="notice" role="status"></p>
+<div class="only municipality"><div class="sign"><div><div><h1 id="name"></h1><p class="where" id="where"></p>
+<div class="score"><div class="rosette"><svg id="rosette" viewBox="0 0 200 250" aria-hidden="true"></svg><strong id="score"></strong></div><span>su 100: quanta parte dei dati troviamo</span></div><p class="why" id="why"></p></div>
 <div><div class="wall" id="wall"></div><p id="tip" aria-live="polite"></p><div class="key" id="key"></div></div></div></div></div>
 </div></header>
-<main class="solo comune">
-<section class="band"><div class="in"><h2>Le risposte</h2><p id="stato" role="status"></p><div id="qa"></div></div></section>
+<main class="only municipality">
+<section class="band"><div class="in"><h2>Le risposte</h2><p id="progress" role="status"></p><div id="qa"></div></div></section>
 <section class="band lack"><div class="in"><h2>Che cosa non trovi qui</h2><div class="two" id="lack"></div></div></section>
 <section class="band"><div class="in how"><h2>Come nasce il punteggio</h2><div>
 <p id="calc"></p><p>Dice quanto è facile trovare i dati di questo comune, da qualunque ente ufficiale arrivino. <strong>Non è un voto al sindaco o agli uffici:</strong> se il sito non risponde ai nostri programmi, il punteggio scende anche quando il comune ha pubblicato tutto.</p>
-<p id="fuori"></p><p><a id="dettagli">Tutti i dettagli, file per file</a></p><p id="letto"></p></div></div></section>
+<p id="not-counted"></p><p><a id="details">Tutti i dettagli, file per file</a></p><p id="last-read"></p></div></div></section>
 </main>
 <footer class="band"><div class="in"><p>Un progetto indipendente e senza scopo di lucro: non è il sito del comune. Gli indirizzi vengono da <a href="https://italian-open-data.github.io/italian-open-data/">Italian Open Data</a>, molti numeri da <a href="https://cruscotto-italia.dati.gov.it/">Cruscotto Italia</a> di AgID (CC BY 4.0), letti in questo momento. Questa pagina non registra che cosa cerchi.</p></div></footer>
 </body>
