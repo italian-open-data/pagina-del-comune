@@ -50,6 +50,12 @@ test('un comune può stare in due zone sismiche', () => {
   assert.deepEqual([con([2]), con([3, 4])], ['Zona 2', 'Zone 3 e 4']);
 });
 
+test('per l\'autobus si apre la pagina degli orari, non il file', () => {
+  const s = { kind: 'timetable', publisher: 'Azienda', stops: 23, lines: 1, links: [{ kind: 'file', url: 'https://esempio.it/gtfs.zip' }, { kind: 'timetable', url: 'https://esempio.it/orari' }] };
+  const b = cerca(tutte({ istat: '000000', name: 'Prova', datasets: [{ id: 'B01', state: 'available', sources: [s] }] }, null), 'C\'è l\'autobus?');
+  assert.deepEqual([b.a, b.u], ['1 linea, 23 fermate', 'https://esempio.it/orari']);
+});
+
 test('importi e nomi', () => {
   assert.deepEqual([7807514970, 73776215, 780359, 2500, 145841].map(euro), ['7,8 miliardi di €', '73,8 milioni di €', '780 mila €', '2.500 €', '146 mila €']);
   assert.deepEqual(['ALTAVALLE', "SAN MARTINO D'ALPAGO", 'Cerignola'].map(bello), ['Altavalle', "San Martino D'Alpago", 'Cerignola']);
