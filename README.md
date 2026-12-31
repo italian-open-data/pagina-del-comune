@@ -39,7 +39,7 @@ npm test    # the tests, needs Node 22
 | `js/catalog.js` | The short name and the icon of each dataset |
 | `data/municipalities.json` | The list for the search, written by `tools/municipalities.py` |
 
-[comuni-in-pixel](https://github.com/italian-open-data/comuni-in-pixel), the same data as a game, has its own copy of the score, the catalog and the list: when they change here, they change there.
+[comuni-in-pixel](https://github.com/italian-open-data/comuni-in-pixel), the same data as a game (each municipality links to it), has its own copy of the score, the catalog and the list: when they change here, they change there.
 
 Code, comments and documentation are in English, with an Italian translation of the documents. What the page shows is in Italian. Names that come from a source, such as `reddito_medio_eur`, stay as the source writes them.
 

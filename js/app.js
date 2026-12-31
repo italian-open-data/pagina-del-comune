@@ -84,6 +84,7 @@ function render(f) {
 <div><h3>Non lo sappiamo: ${p.unknown.length}</h3><p>${esc(siteReason(f))} Non trovarli qui non vuol dire che il comune non li abbia pubblicati.</p>${list(p.unknown)}${site ? `<p class="act"><a href="${site}">Prova ad aprire tu il sito del comune</a></p>` : ''}</div>`;
   $('calc').textContent = `Cerchiamo ${p.total} dati. Per ${f.name} ne troviamo ${p.found.length}: ${p.found.length} su ${p.total} fa ${p.score} su 100. Ogni dato pesa uguale.`;
   $('not-counted').textContent = p.maybe_none.length ? `Non contano i dati per cui qui forse non c'è nulla da pubblicare: ${p.maybe_none.map(nameOf).join(', ')}.` : '';
+  $('game').href = `https://italian-open-data.github.io/comuni-in-pixel/#${f.istat}`;
   $('details').href = `https://italian-open-data.github.io/italian-open-data/municipalities/${f.istat}.html`;
   const u = f.reading?.last_attempt?.slice(0, 10).split('-').reverse().join('/');
   $('last-read').textContent = u ? `Ultima lettura del sito del comune: ${u}.` : '';

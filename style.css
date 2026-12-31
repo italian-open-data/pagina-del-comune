@@ -18,7 +18,7 @@ form button{height:46px;border:0;border-radius:6px;padding:0 18px;font:700 16px 
 h1{font-size:clamp(40px,6.2vw,72px);font-weight:900;line-height:1;letter-spacing:-.01em}
 .where{color:#4b5563;margin-top:6px}
 .score{display:flex;align-items:center;gap:18px;margin-top:18px}.rosette{position:relative;flex:none;width:clamp(168px,19vw,210px)}.rosette svg{display:block;width:100%}.rosette strong{position:absolute;left:0;right:0;top:39.5%;transform:translateY(-46%);text-align:center;font-size:clamp(58px,6.6vw,73px);line-height:1;font-weight:900;color:#0b4da2}.score>span{font-weight:700;font-size:19px;line-height:1.25}
-.why{margin-top:18px;max-width:44ch}
+.why{margin-top:18px;max-width:44ch}.play{margin-top:14px;font-weight:700}.play a{color:#0b4da2;display:inline-block;padding:8px 0}
 .wall{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}
 .wall button{aspect-ratio:1;border:0;border-radius:6px;padding:0;cursor:pointer;display:grid;place-items:center;color:#fff}.wall svg{width:62%;height:62%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .found{background:#0b4da2}.missing{background:#e0312f}.wall .unknown,.key .unknown{background:#eef1f5;color:#5b6675;border:2px dashed #8c97a6}
