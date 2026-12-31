@@ -450,6 +450,9 @@
       "state": "ok",
       "license": "CC-BY-4.0",
       "says": "41 fermate · 1 linee · valido fino al 2027-12-31",
+      "stops": 41,
+      "lines": 1,
+      "valid_until": "2027-12-31",
       "links": [
        {
         "kind": "file",
@@ -1535,6 +1538,9 @@
       "period": "2025-05-31",
       "license": "CC-BY-4.0",
       "says": "Classificazione sismica: zona 2",
+      "zones": [
+       2
+      ],
       "links": [
        {
         "kind": "list",

@@ -1308,6 +1308,9 @@
       "publisher": "Trentino Trasporti",
       "state": "ok",
       "says": "23 fermate · 1 linee · valido fino al 2027-06-25",
+      "stops": 23,
+      "lines": 1,
+      "valid_until": "2027-06-25",
       "links": [
        {
         "kind": "file",
@@ -2215,6 +2218,9 @@
       "period": "2025-05-31",
       "license": "CC-BY-4.0",
       "says": "Classificazione sismica: zona 3",
+      "zones": [
+       3
+      ],
       "links": [
        {
         "kind": "list",

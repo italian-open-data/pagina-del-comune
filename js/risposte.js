@@ -102,8 +102,8 @@ export function risposte(f, k) {
 
   const ri = D.B03, sr = ri?.sources?.[0];
   r.rifiuti = sr ? { q: 'Quando passa la plastica?', a: ri.state === 'expired' ? 'C\'è un calendario vecchio' : anno(sr.period) ? `C'è il calendario ${anno(sr.period)}` : 'C\'è il calendario', d: ri.state === 'expired' ? 'Quello nuovo non l\'abbiamo trovato.' : '', f: sr.publisher, u: (sr.links?.find(l => l.kind === 'page') ?? sr.links?.[0])?.url } : assente('Quando passa la plastica?', 'B03');
-  const bu = fonte('B01'), fe = /([\d.]+) fermat\w+ · ([\d.]+) line/.exec(bu?.says ?? ''), n = s => +s.replace('.', '');
-  r.bus = bu ? { q: 'C\'è l\'autobus?', a: fe ? `${plur(n(fe[2]), 'linea', 'linee')}, ${plur(n(fe[1]), 'fermata', 'fermate')}` : 'Sì', d: D.B01.state === 'expired' ? 'L\'orario ufficiale che conosciamo è scaduto.' : 'L\'orario ufficiale completo è un file che legge solo un programma.', f: bu.publisher, u: D.B01.page?.url ?? (bu.links?.find(l => l.kind === 'page') ?? bu.links?.[0])?.url } : assente('C\'è l\'autobus?', 'B01');
+  const bu = fonte('B01'), contati = Number.isFinite(bu?.stops) && Number.isFinite(bu?.lines);
+  r.bus = bu ? { q: 'C\'è l\'autobus?', a: contati ? `${plur(bu.lines, 'linea', 'linee')}, ${plur(bu.stops, 'fermata', 'fermate')}` : 'Sì', d: D.B01.state === 'expired' ? 'L\'orario ufficiale che conosciamo è scaduto.' : 'L\'orario ufficiale completo è un file che legge solo un programma.', f: bu.publisher, u: D.B01.page?.url ?? (bu.links?.find(l => l.kind === 'page') ?? bu.links?.[0])?.url } : assente('C\'è l\'autobus?', 'B01');
   const fa = conta('C10'), os = conta('C19').hospital, oss = os ? `E ${plur(os, 'ospedale', 'ospedali')}.` : '';
   r.farmacie = fonte('C10') ? { q: 'Dove trovo una farmacia?', a: fa.pharmacy ? plur(fa.pharmacy, 'farmacia', 'farmacie') : plur(fa.dispensary ?? 0, 'dispensario', 'dispensari'), d: oss, f: 'Ministero della Salute', u: scheda('sanita') } : { q: 'Dove trovo una farmacia?', a: 'Qui nessuna', d: `Non ce ne sono nell'elenco del ministero. ${oss}`.trim(), f: 'Ministero della Salute', u: 'https://www.dati.salute.gov.it/it/dataset/farmacie/' };
   const sc = conta('C11'), gradi = [['nursery', 'infanzia'], ['primary', 'primarie'], ['lower_secondary', 'medie'], ['upper_secondary', 'superiori']].filter(([g]) => sc[g]), ns = gradi.reduce((t, [g]) => t + sc[g], 0);
@@ -115,8 +115,8 @@ export function risposte(f, k) {
 
   const am = kpi.ambiente, ar = k?.territorio?.rifiuti?.ultimo_anno;
   r.riciclo = am?.raccolta_differenziata_pct != null ? { q: 'Quanto si ricicla?', a: `${num(am.raccolta_differenziata_pct, 1)}% dei rifiuti`, d: am.rifiuti_kg_per_abitante ? `${num(am.rifiuti_kg_per_abitante)} kg di rifiuti per abitante${ar ? ` nel ${ar}` : ' in un anno'}.` : '', f: 'ISPRA', u: scheda('territorio') } : fonte('C04') ? { q: 'Quanto si ricicla?', a: 'Si legge sul sito di ISPRA', d: '', f: 'ISPRA', u: fonte('C04').links?.[0]?.url } : assente('Quanto si ricicla?', 'C04');
-  const zo = /zona (\S+)/.exec(fonte('C18')?.says ?? '')?.[1];
-  r.sisma = zo ? { q: 'È zona sismica?', a: `Zona ${zo}`, d: 'Su una scala da 1, la più pericolosa, a 4.', f: 'Protezione Civile', u: scheda('territorio') } : assente('È zona sismica?', 'C18');
+  const zo = D.C18?.sources?.find(s => s.zones?.length)?.zones;
+  r.sisma = zo ? { q: 'È zona sismica?', a: zo.length > 1 ? `Zone ${zo.join(' e ')}` : `Zona ${zo[0]}`, d: `${zo.length > 1 ? 'Il territorio è diviso. ' : ''}Su una scala da 1, la più pericolosa, a 4.`, f: 'Protezione Civile', u: scheda('territorio') } : assente('È zona sismica?', 'C18');
   const fi = kpi.banda_larga_agcom;
   r.fibra = fi?.copertura_ftth_pct != null ? { q: 'Arriva la fibra?', a: `Al ${num(fi.copertura_ftth_pct)}% delle famiglie`, d: '', f: `AGCOM, ${fi.data_rilevazione}`, u: scheda('banda-larga') } : altrove('Arriva la fibra?', 'banda-larga', 'AGCOM');
 

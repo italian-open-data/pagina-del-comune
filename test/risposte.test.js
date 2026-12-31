@@ -45,6 +45,11 @@ test('un comune senza nessun dato non rompe niente', () => {
   assert.equal(tutte(f, null).length, 19);
 });
 
+test('un comune può stare in due zone sismiche', () => {
+  const con = zones => cerca(tutte({ istat: '000000', name: 'Prova', datasets: [{ id: 'C18', state: 'available', sources: [{ kind: 'list', zones }] }] }, null), 'È zona sismica?').a;
+  assert.deepEqual([con([2]), con([3, 4])], ['Zona 2', 'Zone 3 e 4']);
+});
+
 test('importi e nomi', () => {
   assert.deepEqual([7807514970, 73776215, 780359, 2500, 145841].map(euro), ['7,8 miliardi di €', '73,8 milioni di €', '780 mila €', '2.500 €', '146 mila €']);
   assert.deepEqual(['ALTAVALLE', "SAN MARTINO D'ALPAGO", 'Cerignola'].map(bello), ['Altavalle', "San Martino D'Alpago", 'Cerignola']);
