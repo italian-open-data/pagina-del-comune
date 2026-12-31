@@ -1,0 +1,1724 @@
+{
+ "indice": {
+  "schema_version": 1,
+  "istat": "071020",
+  "name": "Cerignola",
+  "province": "Foggia",
+  "region": "Puglia",
+  "size": "medium",
+  "website": "https://comune.cerignola.fg.it/",
+  "transparency_section": "https://cerignola.halleyweb.it/zf/index.php/trasparenza",
+  "reading": {
+   "result": "no_answer",
+   "last_attempt": "2026-12-24T10:10:55Z",
+   "reasons": [
+    {
+     "reason": "unreachable",
+     "remedy": "wait"
+    }
+   ]
+  },
+  "datasets": [
+   {
+    "id": "A01",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A02",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A03",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": [
+     {
+      "name": "SIOPE",
+      "kind": "portal",
+      "publisher": "MEF - SIOPE",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026",
+      "license": "CC-BY-4.0",
+      "says": "Incassi e pagamenti voce per voce; solo i totali, senza i beneficiari",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#spese"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/siope/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#spese",
+     "holds": "Incassi e pagamenti voce per voce; solo i totali, senza i beneficiari",
+     "source": "MEF - SIOPE",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A04",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A05",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A06",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A07",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A08",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": [
+     {
+      "name": "MEF",
+      "kind": "portal",
+      "publisher": "MEF",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 1909,
+      "period": "2023",
+      "license": "CC-BY-4.0",
+      "says": "Gli edifici e i terreni degli enti pubblici",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#patrimonio-pa"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/immobili_pa/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#patrimonio-pa",
+     "holds": "Gli edifici e i terreni degli enti pubblici",
+     "source": "MEF",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A09",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": [
+     {
+      "name": "BDAP",
+      "kind": "portal",
+      "publisher": "MEF - BDAP",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 76,
+      "period": "2026-11-05",
+      "license": "CC-BY-4.0",
+      "says": "Le opere pubbliche, con i costi e lo stato di avanzamento",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#opere"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#opere",
+     "holds": "Le opere pubbliche, con i costi e lo stato di avanzamento",
+     "source": "MEF - BDAP",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A10",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A11",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A12",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A13",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A14",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A15",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A16",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A17",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A18",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A19",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A20",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A21",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A22",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A23",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A24",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A25",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A26",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A27",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A28",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A29",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A30",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A31",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A32",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A33",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A34",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A35",
+    "status": "to_verify",
+    "state": "not_searched",
+    "reason": "unreachable",
+    "only_if_any": true,
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "A36",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "link": {
+     "url": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/4160310190/cod/38/md/0",
+     "period": "2025"
+    },
+    "sources": [
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno",
+      "state": "ok",
+      "period": "2025",
+      "says": "Relazioni sui proventi delle multe stradali",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/4160310190/cod/38/md/0"
+       },
+       {
+        "kind": "list",
+        "url": "https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Relazioni sui proventi delle multe stradali",
+      "publisher": "Ministero dell'Interno",
+      "date": "2025-12-31",
+      "municipality_page": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/4160310190/cod/38/md/0",
+      "page": "https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38",
+      "url": "https://finanzalocale.interno.gov.it/apps/json/anag.json",
+      "counts": {
+       "report": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "B01",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip",
+     "period": "current",
+     "format": "GTFS"
+    },
+    "sources": [
+     {
+      "name": "GTFS",
+      "kind": "timetable",
+      "publisher": "Comune di Cerignola",
+      "state": "ok",
+      "license": "CC-BY-4.0",
+      "says": "41 fermate · 1 linee · valido fino al 2027-12-31",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip"
+       },
+       {
+        "kind": "page",
+        "url": "https://github.com/Comune-di-Cerignola/trasporti-gtfs"
+       }
+      ]
+     }
+    ],
+    "page": {
+     "url": "https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/"
+    }
+   },
+   {
+    "id": "B02",
+    "status": "missing",
+    "state": "not_in_timetables",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B03",
+    "status": "to_verify",
+    "state": "section_not_found",
+    "holder": "municipality",
+    "sources": [],
+    "service_page": {
+     "outcome": "no_link",
+     "read": "2026-12-28"
+    }
+   },
+   {
+    "id": "B04",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://comune.cerignola.fg.it/vivere-il-comune/luoghi/",
+     "period": "current",
+     "format": "HTML"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Cerignola",
+      "state": "ok",
+      "period": "current",
+      "format": "HTML",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://comune.cerignola.fg.it/vivere-il-comune/luoghi/"
+       }
+      ]
+     }
+    ],
+    "page": {
+     "url": "https://comune.cerignola.fg.it/vivere-il-comune/luoghi/",
+     "outcome": "ok",
+     "checked": "2026-12-25",
+     "format": "HTML",
+     "bytes": 305529
+    },
+    "service_page": {
+     "outcome": "found",
+     "url": "https://comune.cerignola.fg.it/vivere-il-comune/luoghi",
+     "items": 95,
+     "is_total": true,
+     "read": "2026-12-25"
+    }
+   },
+   {
+    "id": "B05",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni",
+     "period": "2026-01-27"
+    },
+    "sources": [
+     {
+      "name": "MIT",
+      "kind": "list",
+      "publisher": "Ministero delle Infrastrutture e dei Trasporti",
+      "state": "ok",
+      "period": "2026-01-27",
+      "says": "Autorizzato a controllare la ZTL con le telecamere",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2026-01/elencovarchi_27_01_2026.pdf"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Autorizzato a controllare la ZTL con le telecamere",
+      "publisher": "Ministero delle Infrastrutture e dei Trasporti",
+      "date": "2026-01-27",
+      "page": "https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni",
+      "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2026-01/elencovarchi_27_01_2026.pdf",
+      "counts": {
+       "traffic_cameras": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "B06",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B07",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://comune.cerignola.fg.it/feed/?post_type=evento",
+     "period": "current",
+     "format": "XML"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Cerignola",
+      "state": "ok",
+      "period": "current",
+      "format": "XML",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://comune.cerignola.fg.it/feed/?post_type=evento"
+       }
+      ]
+     }
+    ],
+    "page": {
+     "url": "https://comune.cerignola.fg.it/vivere-il-comune/eventi/",
+     "outcome": "ok",
+     "checked": "2026-12-25",
+     "format": "HTML",
+     "bytes": 780665
+    },
+    "service_page": {
+     "outcome": "found",
+     "url": "https://comune.cerignola.fg.it/vivere-il-comune/eventi",
+     "items": 182,
+     "is_total": true,
+     "read": "2026-12-25"
+    }
+   },
+   {
+    "id": "B08",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B09",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "C01",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://demo.istat.it/app/?i=POS&l=it"
+    },
+    "sources": [
+     {
+      "name": "ISTAT",
+      "kind": "list",
+      "publisher": "ISTAT",
+      "state": "ok",
+      "count": 56711,
+      "period": "2026-01-01",
+      "says": "Popolazione per età, sesso e stato civile: 56.711 abitanti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://demo.istat.it/app/?i=POS&l=it"
+       },
+       {
+        "kind": "file",
+        "url": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"
+       }
+      ]
+     },
+     {
+      "name": "ISTAT",
+      "kind": "list",
+      "publisher": "ISTAT",
+      "state": "ok",
+      "period": "2025",
+      "says": "Nati, morti e trasferimenti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://demo.istat.it/app/?i=P02&l=it"
+       },
+       {
+        "kind": "file",
+        "url": "https://demo.istat.it/data/p2/P2_2025_it_Comuni.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Popolazione per età, sesso e stato civile",
+      "publisher": "ISTAT",
+      "date": "2026-01-01",
+      "page": "https://demo.istat.it/app/?i=POS&l=it",
+      "url": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "counts": {
+       "residents": 56711
+      }
+     },
+     {
+      "title": "Nati, morti e trasferimenti",
+      "publisher": "ISTAT",
+      "date": "2025-12-31",
+      "page": "https://demo.istat.it/app/?i=P02&l=it",
+      "url": "https://demo.istat.it/data/p2/P2_2025_it_Comuni.zip",
+      "counts": {
+       "own": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C02",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": []
+   },
+   {
+    "id": "C03",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "SIOPE",
+      "kind": "portal",
+      "publisher": "MEF - SIOPE",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026",
+      "license": "CC-BY-4.0",
+      "says": "Quanto è entrato e quanto è stato pagato, voce per voce",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#spese"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/siope/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#spese",
+     "holds": "Quanto è entrato e quanto è stato pagato, voce per voce",
+     "source": "MEF - SIOPE",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C04",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=16071020&regid=16071020",
+     "period": "2025"
+    },
+    "sources": [
+     {
+      "name": "ISPRA",
+      "kind": "list",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "state": "ok",
+      "period": "2025",
+      "says": "Rifiuti prodotti e raccolta differenziata",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=16071020&regid=16071020"
+       },
+       {
+        "kind": "list",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/get/getDettaglioComunale.csv.php?&aa=2025"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Rifiuti prodotti e raccolta differenziata",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "date": "2025-12-31",
+      "municipality_page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=16071020&regid=16071020",
+      "page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune",
+      "url": "https://www.catasto-rifiuti.isprambiente.it/get/getDettaglioComunale.csv.php?&aa=2025",
+      "counts": {
+       "own": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C05",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://ted.europa.eu/it/search/result?query=organisation-identifier-buyer%3D00362170714&search-scope=ALL"
+    },
+    "sources": [
+     {
+      "name": "TED",
+      "kind": "list",
+      "publisher": "Unione europea - TED (Tenders Electronic Daily)",
+      "state": "ok",
+      "count": 11,
+      "period": "2026-12-26",
+      "license": "riuso libero",
+      "says": "Contratti sopra le soglie europee, ultimi 12 mesi: 8 bandi · 3 esiti di gara",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://ted.europa.eu/it/search/result?query=organisation-identifier-buyer%3D00362170714&search-scope=ALL"
+       },
+       {
+        "kind": "list",
+        "url": "https://ted.europa.eu/it/"
+       }
+      ]
+     },
+     {
+      "name": "ANAC",
+      "kind": "portal",
+      "publisher": "ANAC",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 130,
+      "period": "2026-11-30",
+      "license": "CC-BY-4.0",
+      "says": "I contratti affidati, anche quelli piccoli",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#contratti"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Contratti sopra le soglie europee, ultimi 12 mesi",
+      "publisher": "Unione europea - TED (Tenders Electronic Daily)",
+      "date": "2026-12-26",
+      "municipality_page": "https://ted.europa.eu/it/search/result?query=organisation-identifier-buyer%3D00362170714&search-scope=ALL",
+      "page": "https://ted.europa.eu/it/",
+      "url": "https://api.ted.europa.eu/v3/notices/search",
+      "license": "riuso libero",
+      "counts": {
+       "tender_call": 8,
+       "tender_award": 3
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#contratti",
+     "holds": "I contratti affidati, anche quelli piccoli",
+     "source": "ANAC",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C06",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://padigitale2026.gov.it/open-data"
+    },
+    "sources": [
+     {
+      "name": "PA digitale",
+      "kind": "list",
+      "publisher": "Dipartimento per la trasformazione digitale - PA digitale 2026",
+      "state": "ok",
+      "count": 10,
+      "period": "2026-12-22",
+      "license": "CC-BY-4.0",
+      "says": "Progetti digitali del PNRR: 10 conclusi e pagati",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://padigitale2026.gov.it/open-data"
+       },
+       {
+        "kind": "file",
+        "url": "https://raw.githubusercontent.com/teamdigitale/padigitale2026-opendata/main/data/candidature_comuni_finanziate.csv"
+       }
+      ]
+     },
+     {
+      "name": "Italia Domani",
+      "kind": "portal",
+      "publisher": "Italia Domani",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 35,
+      "period": "2026-06-13",
+      "license": "CC-BY-4.0",
+      "says": "Tutti i progetti PNRR, non solo quelli digitali",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#pnrr"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/pnrr/071020.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Progetti digitali del PNRR",
+      "publisher": "Dipartimento per la trasformazione digitale - PA digitale 2026",
+      "date": "2026-12-22",
+      "page": "https://padigitale2026.gov.it/open-data",
+      "url": "https://raw.githubusercontent.com/teamdigitale/padigitale2026-opendata/main/data/candidature_comuni_finanziate.csv",
+      "license": "CC-BY-4.0",
+      "counts": {
+       "project_paid": 10
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#pnrr",
+     "holds": "Tutti i progetti PNRR, non solo quelli digitali",
+     "source": "Italia Domani",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C07",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": []
+   },
+   {
+    "id": "C08",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+     "period": "2026"
+    },
+    "sources": [
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2026-03-22",
+      "says": "Referendum",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20260322.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2025-11-23",
+      "says": "Elezioni regionali",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20251123.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2024-06-09",
+      "says": "Elezioni europee",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/europee/Europee-20240609.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2022-09-25",
+      "says": "Elezioni politiche (Camera)",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20220925.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2021-10-03",
+      "says": "Elezioni comunali",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/comunali/comunali-20211003.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Elezioni europee",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2024-06-09",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/Europee-20240609.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Elezioni comunali",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2021-10-03",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/comunali/comunali-20211003.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Elezioni politiche (Camera)",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2022-09-25",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20220925.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Referendum",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2026-03-22",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20260322.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Elezioni regionali",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2025-11-23",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20251123.zip",
+      "counts": {
+       "vote": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C09",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "ISPRA",
+      "kind": "portal",
+      "publisher": "ISPRA",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "Quanto suolo è stato costruito",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#territorio"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/territorio/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#territorio",
+     "holds": "Quanto suolo è stato costruito",
+     "source": "ISPRA",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C10",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.dati.salute.gov.it/it/dataset/farmacie/"
+    },
+    "sources": [
+     {
+      "name": "Salute",
+      "kind": "list",
+      "publisher": "Ministero della Salute",
+      "state": "ok",
+      "count": 18,
+      "period": "2026-12-25",
+      "license": "IODL-2.0",
+      "says": "Farmacie: 18 farmacie",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www.dati.salute.gov.it/it/dataset/farmacie/"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261225.csv"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Farmacie",
+      "publisher": "Ministero della Salute",
+      "date": "2026-12-25",
+      "page": "https://www.dati.salute.gov.it/it/dataset/farmacie/",
+      "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261225.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "pharmacy": 18
+      }
+     }
+    ]
+   },
+   {
+    "id": "C11",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT"
+    },
+    "sources": [
+     {
+      "name": "Istruzione",
+      "kind": "list",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "state": "ok",
+      "count": 29,
+      "period": "2026-09-01",
+      "license": "IODL-2.0",
+      "says": "Scuole statali: 10 dell'infanzia · 9 primarie · 4 medie · 6 superiori",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT"
+       },
+       {
+        "kind": "file",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20262720260901.csv"
+       }
+      ]
+     },
+     {
+      "name": "Istruzione",
+      "kind": "list",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "state": "ok",
+      "count": 16,
+      "period": "2026-09-01",
+      "license": "IODL-2.0",
+      "says": "Scuole paritarie: 11 dell'infanzia · 5 primarie",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0410SCUANAGRAFEPAR"
+       },
+       {
+        "kind": "file",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFEPAR20262720260901.csv"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Scuole statali",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "date": "2026-09-01",
+      "page": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT",
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20262720260901.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "nursery": 10,
+       "primary": 9,
+       "lower_secondary": 4,
+       "upper_secondary": 6
+      }
+     },
+     {
+      "title": "Scuole paritarie",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "date": "2026-09-01",
+      "page": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0410SCUANAGRAFEPAR",
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFEPAR20262720260901.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "nursery": 11,
+       "primary": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "C12",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download"
+    },
+    "sources": [
+     {
+      "name": "Ragioneria",
+      "kind": "list",
+      "publisher": "Ragioneria Generale dello Stato",
+      "state": "ok",
+      "count": 150,
+      "period": "2024",
+      "says": "Conto annuale del personale: 150 dipendenti a tempo indeterminato",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download"
+       },
+       {
+        "kind": "file",
+        "url": "https://contoannuale.rgs.mef.gov.it/ext/CSV/2024Tutto.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Conto annuale del personale",
+      "publisher": "Ragioneria Generale dello Stato",
+      "date": "2024-12-31",
+      "page": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download",
+      "url": "https://contoannuale.rgs.mef.gov.it/ext/CSV/2024Tutto.zip",
+      "counts": {
+       "employees": 150
+      }
+     }
+    ]
+   },
+   {
+    "id": "C13",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti"
+    },
+    "sources": [
+     {
+      "name": "MIMIT",
+      "kind": "list",
+      "publisher": "Ministero delle Imprese e del Made in Italy",
+      "state": "ok",
+      "count": 27,
+      "period": "2026-12-24",
+      "license": "IODL-2.0",
+      "says": "Distributori di carburante: 18 distributori · 9 in autostrada",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Distributori di carburante",
+      "publisher": "Ministero delle Imprese e del Made in Italy",
+      "date": "2026-12-24",
+      "page": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+      "url": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "fuel_station": 18,
+       "motorway_fuel_station": 9
+      }
+     }
+    ]
+   },
+   {
+    "id": "C14",
+    "status": "to_verify",
+    "state": "not_in_timetables",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "PUN",
+      "kind": "portal",
+      "publisher": "Piattaforma Unica Nazionale (GSE)",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 90,
+      "period": "2026-12-26",
+      "license": "CC-BY-4.0",
+      "says": "I punti di ricarica di tutte le reti",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#pun"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/pun/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#pun",
+     "holds": "I punti di ricarica di tutte le reti",
+     "source": "Piattaforma Unica Nazionale (GSE)",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C15",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"
+    },
+    "sources": [
+     {
+      "name": "MEF",
+      "kind": "list",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "state": "ok",
+      "count": 34608,
+      "period": "2024",
+      "license": "CC-BY-3.0-IT",
+      "says": "Redditi dichiarati: 34.608 contribuenti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"
+       },
+       {
+        "kind": "file",
+        "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip"
+       }
+      ]
+     },
+     {
+      "name": "MEF",
+      "kind": "portal",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "I redditi dichiarati, nel complesso",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#redditi"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/redditi/071020.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Redditi dichiarati",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "date": "2024-12-31",
+      "page": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes",
+      "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip",
+      "license": "CC-BY-3.0-IT",
+      "counts": {
+       "taxpayers": 34608
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#redditi",
+     "holds": "I redditi dichiarati, nel complesso",
+     "source": "MEF - Dipartimento delle Finanze",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C16",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "ISTAT",
+      "kind": "portal",
+      "publisher": "ACI, ISTAT",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "Gli incidenti stradali e i veicoli registrati",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#veicoli"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/veicoli/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#veicoli",
+     "holds": "Gli incidenti stradali e i veicoli registrati",
+     "source": "ACI, ISTAT",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C17",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "AGCOM",
+      "kind": "portal",
+      "publisher": "AGCOM",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026-09-30",
+      "license": "CC-BY-4.0",
+      "says": "Quante famiglie sono raggiunte dalla fibra",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#banda-larga"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/agcom_bbmap/071020.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#banda-larga",
+     "holds": "Quante famiglie sono raggiunte dalla fibra",
+     "source": "AGCOM",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C18",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/",
+     "period": "2025-05-31"
+    },
+    "sources": [
+     {
+      "name": "Protezione Civile",
+      "kind": "list",
+      "publisher": "Dipartimento della Protezione Civile",
+      "state": "ok",
+      "period": "2025-05-31",
+      "license": "CC-BY-4.0",
+      "says": "Classificazione sismica: zona 2",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/"
+       },
+       {
+        "kind": "file",
+        "url": "https://rischi.protezionecivile.gov.it/static/4717c6a369cdc298b69730c9d740e39a/classificazione-sismica-aggiornata-maggio-2025.csv"
+       }
+      ]
+     },
+     {
+      "name": "ISPRA",
+      "kind": "portal",
+      "publisher": "Protezione Civile, ISPRA",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "license": "CC-BY-4.0",
+      "says": "La zona sismica e le aree a rischio di frane e alluvioni",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#territorio"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/territorio/071020.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Classificazione sismica",
+      "publisher": "Dipartimento della Protezione Civile",
+      "date": "2025-05-31",
+      "page": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/",
+      "url": "https://rischi.protezionecivile.gov.it/static/4717c6a369cdc298b69730c9d740e39a/classificazione-sismica-aggiornata-maggio-2025.csv",
+      "license": "CC-BY-4.0",
+      "counts": {
+       "seismic_zone_2": 1
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#territorio",
+     "holds": "La zona sismica e le aree a rischio di frane e alluvioni",
+     "source": "Protezione Civile, ISPRA",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C19",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/"
+    },
+    "sources": [
+     {
+      "name": "Salute",
+      "kind": "list",
+      "publisher": "Ministero della Salute",
+      "state": "ok",
+      "count": 1,
+      "period": "2023-01-01",
+      "license": "IODL-2.0",
+      "says": "Strutture di ricovero: 1 ospedale",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.dati.salute.gov.it/sites/default/files/2025-07/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2023_0.csv"
+       }
+      ]
+     },
+     {
+      "name": "Salute",
+      "kind": "portal",
+      "publisher": "Ministero della Salute",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 1,
+      "period": "2023",
+      "license": "CC-BY-4.0",
+      "says": "Gli ospedali e i loro posti letto",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#sanita"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/sanita_mds/071020.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Strutture di ricovero",
+      "publisher": "Ministero della Salute",
+      "date": "2023-01-01",
+      "page": "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/",
+      "url": "https://www.dati.salute.gov.it/sites/default/files/2025-07/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2023_0.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "hospital": 1
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#sanita",
+     "holds": "Gli ospedali e i loro posti letto",
+     "source": "Ministero della Salute",
+     "license": "CC-BY-4.0"
+    }
+   }
+  ]
+ },
+ "cruscotto": {
+  "kpi_summary": {
+   "redditi_mef": {
+    "anno_fiscale": 2024,
+    "n_contribuenti": 34608,
+    "reddito_medio_eur": 15250,
+    "imposta_netta_media_eur": 3052
+   },
+   "contratti_anac": {
+    "n_aggiudicazioni": 130,
+    "importo_totale_eur": 11603306,
+    "importo_per_abitante_eur": 204.6,
+    "ultima_aggiudicazione": "2026-11-30"
+   },
+   "pnrr": {
+    "n_progetti": 36,
+    "n_concluso": 11,
+    "n_in_corso": 25,
+    "importo_assegnato_eur": 19890973,
+    "importo_per_abitante_eur": 350.74
+   },
+   "siope": {
+    "anno": 2026,
+    "totale_uscite_eur": 73776215.51,
+    "uscite_per_abitante_eur": 1300.92,
+    "totale_incassi_eur": 78020691.72,
+    "incassi_per_abitante_eur": 1375.76,
+    "saldo_cassa_eur": 4244476.21,
+    "mesi_disponibili": 12,
+    "parziale": false
+   },
+   "ambiente": {
+    "superficie_kmq": 593.918,
+    "consumo_suolo_pct": 4.83,
+    "raccolta_differenziata_pct": 57.46,
+    "rifiuti_kg_per_abitante": 467
+   },
+   "banda_larga_agcom": {
+    "famiglie_residenti": 21249,
+    "copertura_ftth_pct": 97.1,
+    "copertura_ftth_20m_pct": 91.2,
+    "data_rilevazione": "30/09/2026"
+   },
+   "ricarica_ev_pun": {
+    "n_totale": 90,
+    "n_attivi": 73,
+    "pct_attivi": 81.1,
+    "potenza_totale_kw": 12979.6,
+    "punti_per_1000_ab": 1.29
+   }
+  },
+  "anac": {
+   "finestra_a": "2026-11-30"
+  },
+  "territorio": {
+   "rifiuti": {
+    "ultimo_anno": 2024
+   }
+  }
+ }
+}

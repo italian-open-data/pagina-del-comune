@@ -1,0 +1,2346 @@
+{
+ "indice": {
+  "schema_version": 1,
+  "istat": "022182",
+  "name": "Stenico",
+  "province": "Trento",
+  "region": "Trentino-Alto Adige/Südtirol",
+  "size": "small",
+  "website": "https://www.comune.stenico.tn.it/",
+  "transparency_section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente",
+  "reading": {
+   "result": "partial",
+   "last_attempt": "2026-12-25T21:55:03Z",
+   "reasons": [
+    {
+     "reason": "unclear",
+     "remedy": "our_work"
+    }
+   ]
+  },
+  "datasets": [
+   {
+    "id": "A01",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1665/41649/2/a9bde0ebb97ef82ee5b2b98add611321.pdf/file/Nota_Integrativa%2B2026-2028%2BStenico.pdf",
+     "period": "2026",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1665/41649/2/a9bde0ebb97ef82ee5b2b98add611321.pdf/file/Nota_Integrativa%2B2026-2028%2BStenico.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo"
+    }
+   },
+   {
+    "id": "A02",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2025",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1676/41959/1/2_Documento+contabile+2025.pdf",
+     "period": "2025",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2025",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1676/41959/1/2_Documento+contabile+2025.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo"
+    }
+   },
+   {
+    "id": "A03",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2024-Q4",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1690/42342/1/Giornale_Mandati_2024.pdf",
+     "period": "2024-Q4",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2024-Q4",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1690/42342/1/Giornale_Mandati_2024.pdf"
+       }
+      ]
+     },
+     {
+      "name": "SIOPE",
+      "kind": "portal",
+      "publisher": "MEF - SIOPE",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026",
+      "license": "CC-BY-4.0",
+      "says": "Incassi e pagamenti voce per voce; solo i totali, senza i beneficiari",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#spese"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/siope/022182.json"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti",
+     "without_period": 1,
+     "without_period_titles": [
+      "Accedi al template"
+     ]
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti"
+    },
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#spese",
+     "holds": "Incassi e pagamenti voce per voce; solo i totali, senza i beneficiari",
+     "source": "MEF - SIOPE",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A04",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026-Q2",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1736/43901/4/2b922d01c5cc5aa4848d753c89ef7ed5.pdf/file/Indice%2Btempestivit%25C3%25A0%2Bdei%2Bpagamenti%2B2%25C2%25B0trim%2B2026.pdf",
+     "period": "2026-Q2",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026-Q2",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1736/43901/4/2b922d01c5cc5aa4848d753c89ef7ed5.pdf/file/Indice%2Btempestivit%25C3%25A0%2Bdei%2Bpagamenti%2B2%25C2%25B0trim%2B2026.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti"
+    }
+   },
+   {
+    "id": "A05",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Atti-di-concessione",
+     "period": "2026",
+     "format": "HTML"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "HTML",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Atti-di-concessione"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Atti-di-concessione"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Atti-di-concessione",
+     "outcome": "not_modified",
+     "checked": "2026-12-30",
+     "format": "HTML",
+     "bytes": 122302
+    }
+   },
+   {
+    "id": "A06",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2023",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1414/34538/2/7264f95ec9032810b342f9bd2ae472c0.pdf/file/modello_2023_C_7272_1_PRTN.pdf",
+     "period": "2023",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2023",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1414/34538/2/7264f95ec9032810b342f9bd2ae472c0.pdf/file/modello_2023_C_7272_1_PRTN.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Dotazione-organica"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Dotazione-organica"
+    }
+   },
+   {
+    "id": "A07",
+    "status": "to_verify",
+    "state": "no_period",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "unchecked",
+      "says": "trovato, ma senza un file o un periodo chiaro",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza"
+    }
+   },
+   {
+    "id": "A08",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2023",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1133/24628/3/419be049589d1cdcc0b282739436b1c5.pdf/file/beni%2Bcomune%2Bstenico_2023.pdf",
+     "period": "2023",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2023",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1133/24628/3/419be049589d1cdcc0b282739436b1c5.pdf/file/beni%2Bcomune%2Bstenico_2023.pdf"
+       }
+      ]
+     },
+     {
+      "name": "MEF",
+      "kind": "portal",
+      "publisher": "MEF",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 249,
+      "period": "2023",
+      "license": "CC-BY-4.0",
+      "says": "Gli edifici e i terreni degli enti pubblici",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#patrimonio-pa"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/immobili_pa/022182.json"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare"
+    },
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#patrimonio-pa",
+     "holds": "Gli edifici e i terreni degli enti pubblici",
+     "source": "MEF",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A09",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2021",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1200/27210/2/opere+pubbliche+2021.pdf",
+     "period": "2021",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2021",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1200/27210/2/opere+pubbliche+2021.pdf"
+       }
+      ]
+     },
+     {
+      "name": "BDAP",
+      "kind": "portal",
+      "publisher": "MEF - BDAP",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 4,
+      "period": "2026-11-05",
+      "license": "CC-BY-4.0",
+      "says": "Le opere pubbliche, con i costi e lo stato di avanzamento",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#opere"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Opere-pubbliche/Atti-di-programmazione-delle-opere-pubbliche",
+     "without_period": 1,
+     "without_period_titles": [
+      "Osservatorio Contratti Pubblici"
+     ]
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Opere-pubbliche/Atti-di-programmazione-delle-opere-pubbliche"
+    },
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#opere",
+     "holds": "Le opere pubbliche, con i costi e lo stato di avanzamento",
+     "source": "MEF - BDAP",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "A10",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1347/32246/10/2dbb05e9e02386d919871995a6d26a08.pdf/file/01_Elenco%2Bcodici%2Bhash%2BStenico%2B3100.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1347/32246/10/2dbb05e9e02386d919871995a6d26a08.pdf/file/01_Elenco%2Bcodici%2Bhash%2BStenico%2B3100.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pianificazione-e-governo-del-territorio"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pianificazione-e-governo-del-territorio"
+    }
+   },
+   {
+    "id": "A11",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1206/27462/2/Controlli+acqua.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1206/27462/2/Controlli+acqua.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Informazioni-ambientali"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Informazioni-ambientali"
+    }
+   },
+   {
+    "id": "A12",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1656/41437/1/fa053328fbebff5d95675d0d329ba5c3.pdf/file/PIAO_Stenico_2026-2028_DEFINITIVO-unito.pdf",
+     "period": "2026",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1656/41437/1/fa053328fbebff5d95675d0d329ba5c3.pdf/file/PIAO_Stenico_2026-2028_DEFINITIVO-unito.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Disposizioni-generali/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Disposizioni-generali/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza"
+    }
+   },
+   {
+    "id": "A13",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1679/42043/1/16_Piano+degli+indicatori+di+bilancio.pdf",
+     "period": "2026",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1679/42043/1/16_Piano+degli+indicatori+di+bilancio.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Piano-degli-indicatori-e-dei-risultati-attesi-di-bilancio"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bilanci/Piano-degli-indicatori-e-dei-risultati-attesi-di-bilancio"
+    }
+   },
+   {
+    "id": "A14",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Costi-contabilizzati"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "section_empty",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Costi-contabilizzati"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Costi-contabilizzati"
+    }
+   },
+   {
+    "id": "A15",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2025",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1723/43415/6/Premi+2025.pdf",
+     "period": "2025",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2025",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1723/43415/6/Premi+2025.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Performance/Ammontare-complessivo-dei-premi"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Performance/Ammontare-complessivo-dei-premi"
+    }
+   },
+   {
+    "id": "A16",
+    "status": "published",
+    "state": "available",
+    "only_if_any": true,
+    "holder": "municipality",
+    "latest": "2024",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1134/24670/3/076f5fe9f6f9d5bbee4e42db8a326c62.xlsx/file/Situazione%2Bcontratti.xlsx",
+     "period": "2024",
+     "format": "XLSX"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2024",
+      "format": "XLSX",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1134/24670/3/076f5fe9f6f9d5bbee4e42db8a326c62.xlsx/file/Situazione%2Bcontratti.xlsx"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Beni-immobili-e-gestione-patrimonio/Canoni-di-locazione-o-affitto"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Beni-immobili-e-gestione-patrimonio/Canoni-di-locazione-o-affitto"
+    }
+   },
+   {
+    "id": "A17",
+    "status": "published",
+    "state": "available",
+    "only_if_any": true,
+    "holder": "municipality",
+    "latest": "2021",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1346/32204/1/b0e1f1c49aa4204be5d0b227e9377418.pdf/file/Partecipate%2BStenico%2B2021%2Be%2B2022.pdf",
+     "period": "2021",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2021",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1346/32204/1/b0e1f1c49aa4204be5d0b227e9377418.pdf/file/Partecipate%2BStenico%2B2021%2Be%2B2022.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Enti-controllati/Societa-partecipate",
+     "without_period": 3,
+     "without_period_titles": [
+      "Oneri e risultati di bilancio società partecipate",
+      "Adesione alla società Garda Dolomiti – Apt S.p.a. · Provvedimenti",
+      "Revisione straordinaria delle partecipazioni · Provvedimenti"
+     ]
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Enti-controllati/Societa-partecipate"
+    }
+   },
+   {
+    "id": "A18",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2025",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1643/41075/2/0339fa5f7f9876a52fba69a8735fa4e9.xml/file/Scheda%2Brelazione%2BRPCT%2B2025%2B-%2BCom.Pres.10.12.2025.xlsx.xml",
+     "period": "2025",
+     "format": "XML"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2025",
+      "format": "XML",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1643/41075/2/0339fa5f7f9876a52fba69a8735fa4e9.xml/file/Scheda%2Brelazione%2BRPCT%2B2025%2B-%2BCom.Pres.10.12.2025.xlsx.xml"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Prevenzione-della-Corruzione"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Prevenzione-della-Corruzione"
+    }
+   },
+   {
+    "id": "A19",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2023",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1345/32162/1/b4ed73ccfa10187a84f9cde4ffbe4bcc.pdf/file/Ammontare%2Bdebiti%2B2023.pdf",
+     "period": "2023",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2023",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1345/32162/1/b4ed73ccfa10187a84f9cde4ffbe4bcc.pdf/file/Ammontare%2Bdebiti%2B2023.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti/Ammontare-complessivo-dei-debiti"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti/Ammontare-complessivo-dei-debiti"
+    }
+   },
+   {
+    "id": "A20",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1714/43029/1/bfc6c2305e597cc331bb96173341c895.pdf/file/Parere%2BStenico%2Bbilancio%2Bprevisione%2B2026-2028.pdf",
+     "period": "2026",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1714/43029/1/bfc6c2305e597cc331bb96173341c895.pdf/file/Parere%2BStenico%2Bbilancio%2Bprevisione%2B2026-2028.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Organi-di-revisione-amministrativa-e-contabile"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Organi-di-revisione-amministrativa-e-contabile"
+    }
+   },
+   {
+    "id": "A21",
+    "status": "published",
+    "state": "available",
+    "only_if_any": true,
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1710/42917/1/6035f8c1946e1e19baefeff7c5693640.pdf/file/706079692Delibera_40_2026_PRSE_con%2Brelazione.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1710/42917/1/6035f8c1946e1e19baefeff7c5693640.pdf/file/706079692Delibera_40_2026_PRSE_con%2Brelazione.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Corte-dei-conti"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Corte-dei-conti"
+    }
+   },
+   {
+    "id": "A22",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2026",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1733/43793/1/4da3aa79185482183ee48d3302feb1f0.pdf/file/Griglia%2Bal%2B15.06.2026_signed.pdf",
+     "period": "2026",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2026",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1733/43793/1/4da3aa79185482183ee48d3302feb1f0.pdf/file/Griglia%2Bal%2B15.06.2026_signed.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Organismi-indipendenti-di-valutazione-nuclei-di-valutazione-o-altri-organismi-con-funzioni-analoghe"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Controlli-e-rilievi-sull-amministrazione/Organismi-indipendenti-di-valutazione-nuclei-di-valutazione-o-altri-organismi-con-funzioni-analoghe"
+    }
+   },
+   {
+    "id": "A23",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "2025",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1644/41118/1/5db237af9e897ae4711c362c40615a88.pdf/file/REGISTRO%2BDEGLI%2BACCESSI%2BANNO%2B2025%2B-%2Bpubblicato.pdf",
+     "period": "2025",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "2025",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1644/41118/1/5db237af9e897ae4711c362c40615a88.pdf/file/REGISTRO%2BDEGLI%2BACCESSI%2BANNO%2B2025%2B-%2Bpubblicato.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Accesso-civico"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Accesso-civico"
+    }
+   },
+   {
+    "id": "A24",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Accessibilita-e-Catalogo-di-dati-metadati-e-banche-dati"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "section_empty",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Accessibilita-e-Catalogo-di-dati-metadati-e-banche-dati",
+     "note": "the section only links elsewhere: form.agid.gov.it"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Altri-contenuti/Accessibilita-e-Catalogo-di-dati-metadati-e-banche-dati"
+    }
+   },
+   {
+    "id": "A25",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Carta-dei-servizi-e-standard-di-qualita"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "section_empty",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Carta-dei-servizi-e-standard-di-qualita"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Servizi-erogati/Carta-dei-servizi-e-standard-di-qualita"
+    }
+   },
+   {
+    "id": "A26",
+    "status": "to_verify",
+    "state": "not_recognised",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Attivita-e-procedimenti/Tipologie-di-procedimento"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "no_matching_items",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Attivita-e-procedimenti/Tipologie-di-procedimento"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Attivita-e-procedimenti/Tipologie-di-procedimento"
+    }
+   },
+   {
+    "id": "A27",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/1094/23048/2/Regolamento_per_applicazione_del_contributo_di_concessione.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/1094/23048/2/Regolamento_per_applicazione_del_contributo_di_concessione.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Criteri-e-modalita"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Sovvenzioni-contributi-sussidi-vantaggi-economici/Criteri-e-modalita"
+    }
+   },
+   {
+    "id": "A28",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1646/41183/2/f2bb1f7c69ddd7566949d6c13089f90a.pdf/file/__ALL_B___REGOLAMENTO_CONTABILE.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/ocmultibinary/download/1646/41183/2/f2bb1f7c69ddd7566949d6c13089f90a.pdf/file/__ALL_B___REGOLAMENTO_CONTABILE.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Disposizioni-generali/Atti-generali"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Disposizioni-generali/Atti-generali"
+    }
+   },
+   {
+    "id": "A29",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/content/download/995/19541/2/Pianta+Organica+Comune+per+Sito.pdf",
+     "period": "current",
+     "format": "PDF"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "PDF",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/content/download/995/19541/2/Pianta+Organica+Comune+per+Sito.pdf"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Organizzazione/Articolazione-degli-uffici"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Organizzazione/Articolazione-degli-uffici"
+    }
+   },
+   {
+    "id": "A30",
+    "status": "to_verify",
+    "state": "no_period",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Contrattazione-integrativa"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "unchecked",
+      "says": "trovato, ma senza un file o un periodo chiaro",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Contrattazione-integrativa"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Contrattazione-integrativa",
+     "without_period": 1,
+     "without_period_titles": [
+      "Contratti integrativi stipulati"
+     ]
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Contrattazione-integrativa"
+    }
+   },
+   {
+    "id": "A31",
+    "status": "missing",
+    "state": "missing",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Performance/Relazione-sulla-performance"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "section_empty",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Performance/Relazione-sulla-performance"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Performance/Relazione-sulla-performance"
+    }
+   },
+   {
+    "id": "A32",
+    "status": "missing",
+    "state": "nothing_recent",
+    "only_if_any": true,
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bandi-di-concorso"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "nothing_recent",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bandi-di-concorso"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Bandi-di-concorso"
+    }
+   },
+   {
+    "id": "A33",
+    "status": "to_verify",
+    "state": "no_period",
+    "only_if_any": true,
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Personale-non-a-tempo-indeterminato"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "unchecked",
+      "says": "trovato, ma senza un file o un periodo chiaro",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Personale-non-a-tempo-indeterminato"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Personale-non-a-tempo-indeterminato",
+     "without_period": 1,
+     "without_period_titles": [
+      "Personale a tempo determinato"
+     ]
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Personale/Personale-non-a-tempo-indeterminato"
+    }
+   },
+   {
+    "id": "A34",
+    "status": "published",
+    "state": "available",
+    "only_if_any": true,
+    "holder": "municipality",
+    "latest": "current",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza",
+     "period": "current",
+     "format": "HTML"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "period": "current",
+      "format": "HTML",
+      "says": "si apre, all'ultimo controllo",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza"
+       }
+      ]
+     }
+    ],
+    "search": {
+     "outcome": "found",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza",
+     "outcome": "ok",
+     "checked": "2026-12-25",
+     "format": "HTML",
+     "bytes": 114928
+    }
+   },
+   {
+    "id": "A35",
+    "status": "missing",
+    "state": "may_be_none",
+    "only_if_any": true,
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Enti-controllati/Enti-pubblici-vigilati"
+    },
+    "sources": [],
+    "search": {
+     "outcome": "section_empty",
+     "section": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Enti-controllati/Enti-pubblici-vigilati"
+    },
+    "page": {
+     "url": "https://www.comune.stenico.tn.it/Amministrazione-Trasparente/Enti-controllati/Enti-pubblici-vigilati"
+    }
+   },
+   {
+    "id": "A36",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "link": {
+     "url": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/2040831710/cod/38/md/0",
+     "period": "2025"
+    },
+    "sources": [
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno",
+      "state": "ok",
+      "period": "2025",
+      "says": "Relazioni sui proventi delle multe stradali",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/2040831710/cod/38/md/0"
+       },
+       {
+        "kind": "list",
+        "url": "https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Relazioni sui proventi delle multe stradali",
+      "publisher": "Ministero dell'Interno",
+      "date": "2025-12-31",
+      "municipality_page": "https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/2040831710/cod/38/md/0",
+      "page": "https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38",
+      "url": "https://finanzalocale.interno.gov.it/apps/json/anag.json",
+      "counts": {
+       "report": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "B01",
+    "status": "to_verify",
+    "state": "available",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip",
+     "period": "current",
+     "format": "GTFS"
+    },
+    "sources": [
+     {
+      "name": "GTFS",
+      "kind": "timetable",
+      "publisher": "Trentino Trasporti",
+      "state": "ok",
+      "says": "23 fermate · 1 linee · valido fino al 2027-06-25",
+      "links": [
+       {
+        "kind": "file",
+        "url": "https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip"
+       },
+       {
+        "kind": "page",
+        "url": "https://www.trentinotrasporti.it/it/opendata-it"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "B02",
+    "status": "to_verify",
+    "state": "not_in_timetables",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B03",
+    "status": "to_verify",
+    "state": "section_not_found",
+    "holder": "municipality",
+    "sources": [],
+    "service_page": {
+     "outcome": "no_link",
+     "read": "2026-12-28"
+    }
+   },
+   {
+    "id": "B04",
+    "status": "published",
+    "state": "available",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Vivere-il-Comune/Luoghi"
+    },
+    "sources": [
+     {
+      "name": "Comune",
+      "kind": "municipality",
+      "publisher": "Comune di Stenico",
+      "state": "ok",
+      "says": "una pagina del suo sito",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.comune.stenico.tn.it/Vivere-il-Comune/Luoghi"
+       }
+      ]
+     }
+    ],
+    "service_page": {
+     "outcome": "found",
+     "url": "https://www.comune.stenico.tn.it/Vivere-il-Comune/Luoghi",
+     "read": "2026-12-25"
+    }
+   },
+   {
+    "id": "B05",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B06",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B07",
+    "status": "to_verify",
+    "state": "not_recognised",
+    "holder": "municipality",
+    "link": {
+     "url": "https://www.comune.stenico.tn.it/Vivere-il-Comune/Eventi"
+    },
+    "sources": [],
+    "service_page": {
+     "outcome": "unclear",
+     "url": "https://www.comune.stenico.tn.it/Vivere-il-Comune/Eventi",
+     "read": "2026-12-25"
+    }
+   },
+   {
+    "id": "B08",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "B09",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "municipality",
+    "sources": []
+   },
+   {
+    "id": "C01",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://demo.istat.it/app/?i=POS&l=it"
+    },
+    "sources": [
+     {
+      "name": "ISTAT",
+      "kind": "list",
+      "publisher": "ISTAT",
+      "state": "ok",
+      "count": 1182,
+      "period": "2026-01-01",
+      "says": "Popolazione per età, sesso e stato civile: 1.182 abitanti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://demo.istat.it/app/?i=POS&l=it"
+       },
+       {
+        "kind": "file",
+        "url": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"
+       }
+      ]
+     },
+     {
+      "name": "ISTAT",
+      "kind": "list",
+      "publisher": "ISTAT",
+      "state": "ok",
+      "period": "2025",
+      "says": "Nati, morti e trasferimenti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://demo.istat.it/app/?i=P02&l=it"
+       },
+       {
+        "kind": "file",
+        "url": "https://demo.istat.it/data/p2/P2_2025_it_Comuni.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Popolazione per età, sesso e stato civile",
+      "publisher": "ISTAT",
+      "date": "2026-01-01",
+      "page": "https://demo.istat.it/app/?i=POS&l=it",
+      "url": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "counts": {
+       "residents": 1182
+      }
+     },
+     {
+      "title": "Nati, morti e trasferimenti",
+      "publisher": "ISTAT",
+      "date": "2025-12-31",
+      "page": "https://demo.istat.it/app/?i=P02&l=it",
+      "url": "https://demo.istat.it/data/p2/P2_2025_it_Comuni.zip",
+      "counts": {
+       "own": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C02",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": []
+   },
+   {
+    "id": "C03",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "SIOPE",
+      "kind": "portal",
+      "publisher": "MEF - SIOPE",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026",
+      "license": "CC-BY-4.0",
+      "says": "Quanto è entrato e quanto è stato pagato, voce per voce",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#spese"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/siope/022182.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#spese",
+     "holds": "Quanto è entrato e quanto è stato pagato, voce per voce",
+     "source": "MEF - SIOPE",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C04",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=04022182&regid=04022182",
+     "period": "2025"
+    },
+    "sources": [
+     {
+      "name": "ISPRA",
+      "kind": "list",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "state": "ok",
+      "period": "2025",
+      "says": "Rifiuti prodotti e raccolta differenziata",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=04022182&regid=04022182"
+       },
+       {
+        "kind": "list",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/get/getDettaglioComunale.csv.php?&aa=2025"
+       }
+      ]
+     },
+     {
+      "name": "ISPRA",
+      "kind": "list",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "state": "ok",
+      "period": "2025",
+      "says": "Costi del servizio rifiuti, dati di più comuni insieme",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=04022182&regid=04022182"
+       },
+       {
+        "kind": "list",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadcosticomune"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.catasto-rifiuti.isprambiente.it/costi/getCostiComunaleproc.csv.php?costicomuneproc&aa=2025&regid=1&regid2=Italia&reg1=Italia&p=1"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Rifiuti prodotti e raccolta differenziata",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "date": "2025-12-31",
+      "municipality_page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=04022182&regid=04022182",
+      "page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune",
+      "url": "https://www.catasto-rifiuti.isprambiente.it/get/getDettaglioComunale.csv.php?&aa=2025",
+      "counts": {
+       "own": 1
+      }
+     },
+     {
+      "title": "Costi del servizio rifiuti",
+      "publisher": "ISPRA - Catasto nazionale rifiuti",
+      "date": "2025-12-31",
+      "municipality_page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune=04022182&regid=04022182",
+      "page": "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadcosticomune",
+      "url": "https://www.catasto-rifiuti.isprambiente.it/costi/getCostiComunaleproc.csv.php?costicomuneproc&aa=2025&regid=1&regid2=Italia&reg1=Italia&p=1",
+      "counts": {
+       "group": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C05",
+    "status": "to_verify",
+    "state": "none_listed",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "ANAC",
+      "kind": "portal",
+      "publisher": "ANAC",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 42,
+      "period": "2026-11-30",
+      "license": "CC-BY-4.0",
+      "says": "I contratti affidati, anche quelli piccoli",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#contratti"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#contratti",
+     "holds": "I contratti affidati, anche quelli piccoli",
+     "source": "ANAC",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C06",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://padigitale2026.gov.it/open-data"
+    },
+    "sources": [
+     {
+      "name": "PA digitale",
+      "kind": "list",
+      "publisher": "Dipartimento per la trasformazione digitale - PA digitale 2026",
+      "state": "ok",
+      "count": 6,
+      "period": "2026-12-22",
+      "license": "CC-BY-4.0",
+      "says": "Progetti digitali del PNRR: 6 conclusi e pagati",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://padigitale2026.gov.it/open-data"
+       },
+       {
+        "kind": "file",
+        "url": "https://raw.githubusercontent.com/teamdigitale/padigitale2026-opendata/main/data/candidature_comuni_finanziate.csv"
+       }
+      ]
+     },
+     {
+      "name": "Italia Domani",
+      "kind": "portal",
+      "publisher": "Italia Domani",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 6,
+      "period": "2026-06-13",
+      "license": "CC-BY-4.0",
+      "says": "Tutti i progetti PNRR, non solo quelli digitali",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#pnrr"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/pnrr/022182.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Progetti digitali del PNRR",
+      "publisher": "Dipartimento per la trasformazione digitale - PA digitale 2026",
+      "date": "2026-12-22",
+      "page": "https://padigitale2026.gov.it/open-data",
+      "url": "https://raw.githubusercontent.com/teamdigitale/padigitale2026-opendata/main/data/candidature_comuni_finanziate.csv",
+      "license": "CC-BY-4.0",
+      "counts": {
+       "project_paid": 6
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#pnrr",
+     "holds": "Tutti i progetti PNRR, non solo quelli digitali",
+     "source": "Italia Domani",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C07",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": []
+   },
+   {
+    "id": "C08",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+     "period": "2026"
+    },
+    "sources": [
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2026-03-22",
+      "says": "Referendum",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20260322.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2024-06-09",
+      "says": "Elezioni europee",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/europee/Europee-20240609.zip"
+       }
+      ]
+     },
+     {
+      "name": "Interno",
+      "kind": "list",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "state": "ok",
+      "period": "2022-09-25",
+      "says": "Elezioni politiche (Camera)",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php"
+       },
+       {
+        "kind": "file",
+        "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20220925.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Elezioni europee",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2024-06-09",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/Europee-20240609.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Elezioni politiche (Camera)",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2022-09-25",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20220925.zip",
+      "counts": {
+       "vote": 1
+      }
+     },
+     {
+      "title": "Referendum",
+      "publisher": "Ministero dell'Interno - Eligendo",
+      "date": "2026-03-22",
+      "page": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20260322.zip",
+      "counts": {
+       "vote": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C09",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "ISPRA",
+      "kind": "portal",
+      "publisher": "ISPRA",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "Quanto suolo è stato costruito",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#territorio"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/territorio/022182.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#territorio",
+     "holds": "Quanto suolo è stato costruito",
+     "source": "ISPRA",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C10",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www.dati.salute.gov.it/it/dataset/farmacie/"
+    },
+    "sources": [
+     {
+      "name": "Salute",
+      "kind": "list",
+      "publisher": "Ministero della Salute",
+      "state": "ok",
+      "count": 1,
+      "period": "2026-12-25",
+      "license": "IODL-2.0",
+      "says": "Farmacie: 1 farmacia",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www.dati.salute.gov.it/it/dataset/farmacie/"
+       },
+       {
+        "kind": "file",
+        "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261225.csv"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Farmacie",
+      "publisher": "Ministero della Salute",
+      "date": "2026-12-25",
+      "page": "https://www.dati.salute.gov.it/it/dataset/farmacie/",
+      "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261225.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "pharmacy": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C11",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0420SCUANAAUTSTAT"
+    },
+    "sources": [
+     {
+      "name": "Istruzione",
+      "kind": "list",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "state": "ok",
+      "count": 1,
+      "period": "2026-09-01",
+      "license": "IODL-2.0",
+      "says": "Scuole pubbliche: 1 primaria",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0420SCUANAAUTSTAT"
+       },
+       {
+        "kind": "file",
+        "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAAUTSTAT20262720260901.csv"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Scuole pubbliche",
+      "publisher": "Ministero dell'Istruzione e del Merito",
+      "date": "2026-09-01",
+      "page": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0420SCUANAAUTSTAT",
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAAUTSTAT20262720260901.csv",
+      "license": "IODL-2.0",
+      "counts": {
+       "primary": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "C12",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download"
+    },
+    "sources": [
+     {
+      "name": "Ragioneria",
+      "kind": "list",
+      "publisher": "Ragioneria Generale dello Stato",
+      "state": "ok",
+      "count": 7,
+      "period": "2024",
+      "says": "Conto annuale del personale: 7 dipendenti a tempo indeterminato",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download"
+       },
+       {
+        "kind": "file",
+        "url": "https://contoannuale.rgs.mef.gov.it/ext/CSV/2024Tutto.zip"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Conto annuale del personale",
+      "publisher": "Ragioneria Generale dello Stato",
+      "date": "2024-12-31",
+      "page": "https://contoannuale.rgs.mef.gov.it/web/sicosito/download",
+      "url": "https://contoannuale.rgs.mef.gov.it/ext/CSV/2024Tutto.zip",
+      "counts": {
+       "employees": 7
+      }
+     }
+    ]
+   },
+   {
+    "id": "C13",
+    "status": "not_applicable",
+    "state": "none_listed",
+    "holder": "other",
+    "sources": []
+   },
+   {
+    "id": "C14",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/EChargingStation"
+    },
+    "sources": [
+     {
+      "name": "Open Data Hub",
+      "kind": "list",
+      "publisher": "Open Data Hub - NOI Techpark Alto Adige",
+      "state": "ok",
+      "count": 3,
+      "period": "2026-12-26",
+      "license": "CC0-1.0",
+      "says": "Colonnine di ricarica: 3 stazioni di ricarica che dicono quante prese libere hanno",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/EChargingStation"
+       },
+       {
+        "kind": "live",
+        "url": "https://mobility.api.opendatahub.com/v2/flat,node/EChargingStation/number-available/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE"
+       }
+      ]
+     },
+     {
+      "name": "PUN",
+      "kind": "portal",
+      "publisher": "Piattaforma Unica Nazionale (GSE)",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "count": 6,
+      "period": "2026-12-26",
+      "license": "CC-BY-4.0",
+      "says": "I punti di ricarica di tutte le reti",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#pun"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/pun/022182.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Colonnine di ricarica",
+      "publisher": "Open Data Hub - NOI Techpark Alto Adige",
+      "date": "2026-12-26",
+      "page": "https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/EChargingStation",
+      "url": "https://mobility.api.opendatahub.com/v2/flat,node/EChargingStation/number-available/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE",
+      "license": "CC0-1.0",
+      "counts": {
+       "charging_station": 3
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#pun",
+     "holds": "I punti di ricarica di tutte le reti",
+     "source": "Piattaforma Unica Nazionale (GSE)",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C15",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"
+    },
+    "sources": [
+     {
+      "name": "MEF",
+      "kind": "list",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "state": "ok",
+      "count": 966,
+      "period": "2024",
+      "license": "CC-BY-3.0-IT",
+      "says": "Redditi dichiarati: 966 contribuenti",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes"
+       },
+       {
+        "kind": "file",
+        "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip"
+       }
+      ]
+     },
+     {
+      "name": "MEF",
+      "kind": "portal",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "I redditi dichiarati, nel complesso",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#redditi"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/redditi/022182.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Redditi dichiarati",
+      "publisher": "MEF - Dipartimento delle Finanze",
+      "date": "2024-12-31",
+      "page": "https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes",
+      "url": "https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip",
+      "license": "CC-BY-3.0-IT",
+      "counts": {
+       "taxpayers": 966
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#redditi",
+     "holds": "I redditi dichiarati, nel complesso",
+     "source": "MEF - Dipartimento delle Finanze",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C16",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "ISTAT",
+      "kind": "portal",
+      "publisher": "ACI, ISTAT",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2024",
+      "license": "CC-BY-4.0",
+      "says": "Gli incidenti stradali e i veicoli registrati",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#veicoli"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/veicoli/022182.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#veicoli",
+     "holds": "Gli incidenti stradali e i veicoli registrati",
+     "source": "ACI, ISTAT",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C17",
+    "status": "to_verify",
+    "state": "not_searched",
+    "holder": "other",
+    "sources": [
+     {
+      "name": "AGCOM",
+      "kind": "portal",
+      "publisher": "AGCOM",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "period": "2026-09-30",
+      "license": "CC-BY-4.0",
+      "says": "Quante famiglie sono raggiunte dalla fibra",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#banda-larga"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/agcom_bbmap/022182.json"
+       }
+      ]
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#banda-larga",
+     "holds": "Quante famiglie sono raggiunte dalla fibra",
+     "source": "AGCOM",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C18",
+    "status": "published",
+    "state": "available",
+    "holder": "other",
+    "link": {
+     "url": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/",
+     "period": "2025-05-31"
+    },
+    "sources": [
+     {
+      "name": "Protezione Civile",
+      "kind": "list",
+      "publisher": "Dipartimento della Protezione Civile",
+      "state": "ok",
+      "period": "2025-05-31",
+      "license": "CC-BY-4.0",
+      "says": "Classificazione sismica: zona 3",
+      "links": [
+       {
+        "kind": "list",
+        "url": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/"
+       },
+       {
+        "kind": "file",
+        "url": "https://rischi.protezionecivile.gov.it/static/4717c6a369cdc298b69730c9d740e39a/classificazione-sismica-aggiornata-maggio-2025.csv"
+       }
+      ]
+     },
+     {
+      "name": "ISPRA",
+      "kind": "portal",
+      "publisher": "Protezione Civile, ISPRA",
+      "via": "Cruscotto Italia",
+      "state": "ok",
+      "license": "CC-BY-4.0",
+      "says": "La zona sismica e le aree a rischio di frane e alluvioni",
+      "links": [
+       {
+        "kind": "page",
+        "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#territorio"
+       },
+       {
+        "kind": "json",
+        "url": "https://cruscotto-italia.dati.gov.it/data/territorio/022182.json"
+       }
+      ]
+     }
+    ],
+    "national": [
+     {
+      "title": "Classificazione sismica",
+      "publisher": "Dipartimento della Protezione Civile",
+      "date": "2025-05-31",
+      "page": "https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/",
+      "url": "https://rischi.protezionecivile.gov.it/static/4717c6a369cdc298b69730c9d740e39a/classificazione-sismica-aggiornata-maggio-2025.csv",
+      "license": "CC-BY-4.0",
+      "counts": {
+       "seismic_zone_3": 1
+      }
+     }
+    ],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#territorio",
+     "holds": "La zona sismica e le aree a rischio di frane e alluvioni",
+     "source": "Protezione Civile, ISPRA",
+     "license": "CC-BY-4.0"
+    }
+   },
+   {
+    "id": "C19",
+    "status": "not_applicable",
+    "state": "none_listed",
+    "holder": "other",
+    "sources": [],
+    "portal": {
+     "name": "Cruscotto Italia",
+     "url": "https://cruscotto-italia.dati.gov.it/comune.html?istat=022182#sanita",
+     "holds": "Gli ospedali e i loro posti letto",
+     "source": "Ministero della Salute",
+     "license": "CC-BY-4.0"
+    }
+   }
+  ]
+ },
+ "cruscotto": {
+  "kpi_summary": {
+   "redditi_mef": {
+    "anno_fiscale": 2024,
+    "n_contribuenti": 966,
+    "reddito_medio_eur": 24590,
+    "imposta_netta_media_eur": 4725
+   },
+   "contratti_anac": {
+    "n_aggiudicazioni": 42,
+    "importo_totale_eur": 780359,
+    "importo_per_abitante_eur": 657.98,
+    "ultima_aggiudicazione": "2026-11-30"
+   },
+   "pnrr": {
+    "n_progetti": 6,
+    "n_concluso": 6,
+    "n_in_corso": 0,
+    "importo_assegnato_eur": 145841,
+    "importo_per_abitante_eur": 122.97
+   },
+   "siope": {
+    "anno": 2026,
+    "totale_uscite_eur": 3314285.42,
+    "uscite_per_abitante_eur": 2794.51,
+    "totale_incassi_eur": 3231487.42,
+    "incassi_per_abitante_eur": 2724.69,
+    "saldo_cassa_eur": -82798.0,
+    "mesi_disponibili": 12,
+    "parziale": false
+   },
+   "ambiente": {
+    "superficie_kmq": 49.146,
+    "consumo_suolo_pct": 1.33,
+    "raccolta_differenziata_pct": 87.5,
+    "rifiuti_kg_per_abitante": 557
+   },
+   "banda_larga_agcom": {
+    "famiglie_residenti": 495,
+    "copertura_ftth_pct": 98.1,
+    "copertura_ftth_20m_pct": 75.9,
+    "data_rilevazione": "30/09/2026"
+   },
+   "ricarica_ev_pun": {
+    "n_totale": 6,
+    "n_attivi": 6,
+    "pct_attivi": 100.0,
+    "potenza_totale_kw": 121.7,
+    "punti_per_1000_ab": 5.06
+   }
+  },
+  "anac": {
+   "finestra_a": "2026-11-30"
+  },
+  "territorio": {
+   "rifiuti": {
+    "ultimo_anno": 2024
+   }
+  }
+ }
+}
