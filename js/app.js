@@ -65,7 +65,7 @@ async function dashboard(i, signal) {
 }
 
 // ---- the page
-const card = r => `<div class="${{ missing: 'is-missing', unknown: 'is-unknown' }[r.s] ?? ''}"><p class="q">${esc(r.q)}</p><p class="a">${esc(r.a)}</p>${r.d ? `<p class="d">${esc(r.d)}</p>` : ''}${r.f ? `<p class="f">${r.s ? '' : 'Fonte: '}${url(r.u) ? `<a href="${url(r.u)}">${esc(r.f)}</a>` : esc(r.f)}</p>` : ''}</div>`;
+const card = r => `<div class="${{ missing: 'is-missing', unknown: 'is-unknown' }[r.s] ?? ''}"><p class="q">${esc(r.q)}</p><p class="a">${esc(r.a)}</p>${r.d ? `<p class="d">${esc(r.d)}</p>` : ''}${r.links?.length ? `<p class="d links">${r.links.map(l => url(l.u) ? `<a href="${url(l.u)}">${esc(l.text)}</a>` : esc(l.text)).join(' ')}</p>` : ''}${r.f ? `<p class="f">${r.s ? '' : 'Fonte: '}${url(r.u) ? `<a href="${url(r.u)}">${esc(r.f)}</a>` : esc(r.f)}</p>` : ''}</div>`;
 const renderAnswers = (f, k) => { $('qa').innerHTML = answers(f, k).map(([t, l]) => `<section class="group"><h3>${esc(t)}</h3><div class="qa">${l.map(card).join('')}</div></section>`).join(''); };
 const list = l => `<ul>${l.map(i => `<li>${esc(nameOf(i))}</li>`).join('')}</ul>`;
 

@@ -47,3 +47,4 @@ form{position:relative}
 .only{display:none}body[data-view=home] .home,body[data-view=municipality] .municipality,body[data-view=waiting] .notice,body[data-view=error] .notice{display:block}
 body:not([data-view=municipality]){background:#0b4da2;min-height:100vh;display:flex;flex-direction:column}body:not([data-view=municipality]) .top{flex:1}body[data-view=home] .welcome{padding-top:clamp(24px,13vh,130px)}
 .welcome{max-width:760px}.welcome h1{color:inherit}.welcome p{font-size:20px;margin-top:18px;max-width:56ch}.welcome .examples{display:flex;flex-wrap:wrap;gap:10px 18px}.welcome a,.notice{color:#fff}.notice{font-size:20px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:4px 16px}

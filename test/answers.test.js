@@ -42,7 +42,7 @@ test('without Cruscotto Italia the page still answers', () => {
 test('a municipality without any data breaks nothing', () => {
   const f = { istat: '000000', name: 'Prova', datasets: [] };
   assert.equal(score(f).score, 0);
-  assert.equal(all(f, null).length, 19);
+  assert.equal(all(f, null).length, 20);
 });
 
 test('a municipality can be in two earthquake zones', () => {
@@ -54,6 +54,15 @@ test('for the bus the page of the timetable opens, not the file', () => {
   const s = { kind: 'timetable', publisher: 'Azienda', stops: 23, lines: 1, links: [{ kind: 'file', url: 'https://example.com/gtfs.zip' }, { kind: 'timetable', url: 'https://example.com/timetable' }] };
   const b = pick(all({ istat: '000000', name: 'Prova', datasets: [{ id: 'B01', state: 'available', sources: [s] }] }, null), 'C\'è l\'autobus?');
   assert.deepEqual([b.a, b.u], ['1 linea, 23 fermate', 'https://example.com/timetable']);
+});
+
+test('each place of the municipality opens its own card', () => {
+  const ask = links => pick(all({ istat: '000000', name: 'Prova', datasets: [{ id: 'B04', state: 'available', sources: [{ kind: 'municipality', publisher: 'Comune di Prova', links }] }] }, null), 'Quali luoghi pubblici ci sono?');
+  const page = { kind: 'page', url: 'https://esempio.it/luoghi' };
+  const r = ask([page, { kind: 'place', place: 'library', text: 'Biblioteca', url: 'https://esempio.it/biblioteca' }, { kind: 'place', place: 'sports', text: 'Impianti sportivi', count: 4, url: 'https://esempio.it/sport' }]);
+  assert.deepEqual(r.links, [{ text: 'Biblioteca', u: 'https://esempio.it/biblioteca' }, { text: 'Impianti sportivi (4)', u: 'https://esempio.it/sport' }]);
+  assert.equal(r.u, page.url);
+  assert.deepEqual([ask([page]).a, ask([page]).links], ['C\'è un elenco', []]);
 });
 
 test('amounts and names', () => {

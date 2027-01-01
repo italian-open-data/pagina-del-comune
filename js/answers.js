@@ -121,10 +121,14 @@ export function answers(f, k) {
   const fi = kpi.banda_larga_agcom;
   r.fibre = fi?.copertura_ftth_pct != null ? { q: 'Arriva la fibra?', a: `Al ${num(fi.copertura_ftth_pct)}% delle famiglie`, d: '', f: `AGCOM, ${fi.data_rilevazione}`, u: dashboardPage('banda-larga') } : elsewhere('Arriva la fibra?', 'banda-larga', 'AGCOM');
 
+  // Library, cemetery, town hall…: the municipality's own cards, one link for each kind.
+  const pl = D.B04?.sources?.find(s => s.kind === 'municipality'), cards = (pl?.links ?? []).filter(l => l.kind === 'place' && l.text && l.url);
+  r.places = pl ? { q: 'Quali luoghi pubblici ci sono?', a: cards.length ? 'Ci sono le schede' : 'C\'è un elenco', d: cards.length ? '' : 'Uffici, biblioteche, impianti sportivi e altri luoghi.', links: cards.map(l => ({ text: l.count > 1 ? `${l.text} (${num(l.count)})` : l.text, u: l.url })), f: pl.publisher, u: (pl.links?.find(l => l.kind === 'page') ?? pl.links?.[0])?.url } : absent('Quali luoghi pubblici ci sono?', 'B04');
+
   return [
     ['Il comune in breve', [r.residents, r.employees]],
     ['I soldi', [r.spending, r.contracts, r.pnrr, r.fines, r.budget]],
-    ['Ogni giorno', [r.waste, r.bus, r.pharmacies, r.schools, r.fuel, r.defibrillators]],
+    ['Ogni giorno', [r.waste, r.bus, r.pharmacies, r.schools, r.fuel, r.places, r.defibrillators]],
     ['Regole e aiuti', [r.grants, r.jobs, r.rules]],
     ['Ambiente e territorio', [r.recycling, r.earthquake, r.fibre]],
   ];
