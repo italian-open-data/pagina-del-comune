@@ -75,6 +75,15 @@ test('the waste company gives the recycling centre and its notices, with or with
   assert.deepEqual([without.a, without.u, without.links], ['C\'è la pagina del gestore', 'https://esempio.it/comune', links]);
 });
 
+test('the waste links of the municipality\'s own site show even without a calendar, each once', () => {
+  const ask = b03 => pick(all({ istat: '000000', name: 'Prova', datasets: [{ id: 'B03', ...b03 }] }, null), 'Quando passa la plastica?');
+  const own = [{ kind: 'place', place: 'recycling_centre', text: 'Centro di raccolta', url: 'https://esempio.it/centro' }, { kind: 'bulky_waste', text: 'Ingombranti', year: 2025, url: 'https://esempio.it/ingombranti' }];
+  const links = [{ text: 'Centro di raccolta', u: 'https://esempio.it/centro' }, { text: 'Ingombranti (avviso del 2025)', u: 'https://esempio.it/ingombranti' }];
+  const without = ask({ state: 'section_not_found', sources: [], service_page: { links: own } });
+  assert.deepEqual([without.a, without.links], ['Non lo sappiamo', links]);
+  assert.deepEqual(ask({ state: 'available', sources: [{ kind: 'municipality', publisher: 'Comune', links: [{ kind: 'page', url: 'https://esempio.it/cal' }, ...own] }], service_page: { links: own } }).links, links);
+});
+
 test('amounts and names', () => {
   assert.deepEqual([7807514970, 73776215, 780359, 2500, 145841].map(euro), ['7,8 miliardi di €', '73,8 milioni di €', '780 mila €', '2.500 €', '146 mila €']);
   assert.deepEqual(['ALTAVALLE', "SAN MARTINO D'ALPAGO", 'Cerignola'].map(tidyName), ['Altavalle', "San Martino D'Alpago", 'Cerignola']);
