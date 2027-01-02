@@ -65,6 +65,16 @@ test('each place of the municipality opens its own card', () => {
   assert.deepEqual([ask([page]).a, ask([page]).links], ['C\'è un elenco', []]);
 });
 
+test('the waste company gives the recycling centre and its notices, with or without a calendar', () => {
+  const ask = b03 => pick(all({ istat: '000000', name: 'Prova', datasets: [{ id: 'B03', ...b03 }] }, null), 'Quando passa la plastica?');
+  const extra = [{ kind: 'place', place: 'recycling_centre', text: 'Centro di raccolta', url: 'https://esempio.it/centro' }, { kind: 'notices', url: 'https://esempio.it/avvisi' }];
+  const links = [{ text: 'Centro di raccolta', u: 'https://esempio.it/centro' }, { text: 'Avvisi del gestore', u: 'https://esempio.it/avvisi' }];
+  const withCalendar = ask({ state: 'available', sources: [{ kind: 'list', publisher: 'Gestore', period: '2027', links: [{ kind: 'page', url: 'https://esempio.it/comune' }, ...extra] }] });
+  assert.deepEqual([withCalendar.a, withCalendar.u, withCalendar.links], ['C\'è il calendario 2027', 'https://esempio.it/comune', links]);
+  const without = ask({ state: 'section_not_found', sources: [], national: [{ publisher: 'Gestore', municipality_page: 'https://esempio.it/comune', counts: { waste_page: 1 }, links: extra }] });
+  assert.deepEqual([without.a, without.u, without.links], ['C\'è la pagina del gestore', 'https://esempio.it/comune', links]);
+});
+
 test('amounts and names', () => {
   assert.deepEqual([7807514970, 73776215, 780359, 2500, 145841].map(euro), ['7,8 miliardi di €', '73,8 milioni di €', '780 mila €', '2.500 €', '146 mila €']);
   assert.deepEqual(['ALTAVALLE', "SAN MARTINO D'ALPAGO", 'Cerignola'].map(tidyName), ['Altavalle', "San Martino D'Alpago", 'Cerignola']);
